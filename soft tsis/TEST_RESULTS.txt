@@ -1,0 +1,14 @@
+PASS | T01 Internal anchors resolve
+PASS | T02 Complete en translation keys
+PASS | T03 Complete ru translation keys
+PASS | T04 Complete kk translation keys
+PASS | T05 metadata in all languages
+PASS | T06 local assets exist
+PASS | T07 viewport
+PASS | T08 media queries
+PASS | T09 keyboard focus and skip
+PASS | T10 image alt
+PASS | T11 secure external tabs
+PASS | T12 deferred Instagram
+PASS | T13 storage failure handling
+PASS | T14 no form/auth backend
