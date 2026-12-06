@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Title and description are replaced by app.js for the selected language -->
+  <title>Shointay Aigerim — Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of Shointay Aigerim, Information Systems student at KBTU from Kostanay.">
+  <!-- Optional fonts; the page falls back to system fonts if blocked -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap&subset=cyrillic-ext" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-i18n="name">Shointay Aigerim</a>
+
+      <!-- Language switcher: visible on every viewport size -->
+      <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Language">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-label="Қазақша">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-label="Русский">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-label="English">EN</button>
+      </div>
+
+      <nav class="nav" data-i18n-aria="navLabel" aria-label="Main">
+        <a href="#hometown" data-i18n="nav.hometown">Hometown</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+        <a href="#interests" data-i18n="nav.interests">Interests</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Home / Intro -->
+    <section id="home" class="hero" aria-labelledby="name-heading">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="hello" data-i18n="hero.hi">Hello, I'm</p>
+          <h1 id="name-heading" data-i18n="name">Shointay Aigerim</h1>
+          <p class="lead" data-i18n="hero.intro"></p>
+          <p class="quick">
+            <a class="btn" href="#education" data-i18n="hero.cta1">Education</a>
+            <a class="btn ghost" href="#contact" data-i18n="hero.cta2">Contact</a>
+          </p>
+        </div>
+        <figure class="avatar">
+          <img src="avatar.jpg" width="734" height="1100" data-i18n-alt="hero.photoAlt"
+               alt="Portrait of Aigerim" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Hometown -->
+    <section id="hometown" aria-labelledby="h-hometown">
+      <h2 id="h-hometown" data-i18n="hometown.h"></h2>
+      <div class="body">
+        <p data-i18n="hometown.p1"></p>
+        <p data-i18n="hometown.p2"></p>
+        <p data-i18n="hometown.p3"></p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" aria-labelledby="h-education">
+      <h2 id="h-education" data-i18n="edu.h"></h2>
+      <div class="body">
+        <h3 data-i18n="edu.schoolT"></h3>
+        <p data-i18n="edu.schoolP"></p>
+        <h3 data-i18n="edu.uniT"></h3>
+        <p data-i18n="edu.uniP"></p>
+      </div>
+    </section>
+
+    <!-- Subjects / learning portfolio -->
+    <section id="subjects" aria-labelledby="h-subjects">
+      <h2 id="h-subjects" data-i18n="subjects.h"></h2>
+      <div class="body">
+        <p data-i18n="subjects.intro"></p>
+        <ul class="plain">
+          <li><strong data-i18n="subjects.s1"></strong><span data-i18n="subjects.d1"></span></li>
+          <li><strong data-i18n="subjects.s2"></strong><span data-i18n="subjects.d2"></span></li>
+          <li><strong data-i18n="subjects.s3"></strong><span data-i18n="subjects.d3"></span></li>
+          <li><strong data-i18n="subjects.s4"></strong><em class="tag" data-i18n="subjects.current"></em><span data-i18n="subjects.d4"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Hobbies & extracurriculars -->
+    <section id="interests" aria-labelledby="h-interests">
+      <h2 id="h-interests" data-i18n="hobbies.h"></h2>
+      <div class="body">
+        <h3 data-i18n="hobbies.booksT"></h3>
+        <p data-i18n="hobbies.booksP"></p>
+        <div class="shelves">
+          <figure class="shelf shelf-v">
+            <img src="shelf-vertical.jpg" width="788" height="1400" loading="lazy" decoding="async"
+                 data-i18n-alt="shelf.v.alt" alt="Tall bookshelf with four shelves of books">
+          </figure>
+          <figure class="shelf shelf-h">
+            <img src="shelf-horizontal.jpg" width="1600" height="901" loading="lazy" decoding="async"
+                 data-i18n-alt="shelf.h.alt" alt="Shelf of hardcover novel sets">
+          </figure>
+        </div>
+        <h3 data-i18n="hobbies.animeT"></h3>
+        <p data-i18n="hobbies.animeP"></p>
+        <h3 data-i18n="hobbies.mangaT"></h3>
+        <p data-i18n="hobbies.mangaP"></p>
+
+        <!-- Volunteering project: Jack -->
+        <article class="jack" aria-labelledby="h-jack">
+          <h3 id="h-jack" data-i18n="jack.h"></h3>
+          <p data-i18n="jack.p1"></p>
+          <p><strong data-i18n="jack.p2"></strong></p>
+          <p data-i18n="jack.p3"></p>
+
+          <div class="embed" id="ig-embed">
+            <p class="embed-cap" data-i18n="jack.cap"></p>
+            <div class="embed-frame" id="ig-frame" hidden>
+              <iframe id="ig-iframe" data-src="https://www.instagram.com/help_jack_taldykorgan/embed"
+                      data-i18n-title="jack.iframeTitle" title="Instagram profile preview" loading="lazy"
+                      referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <button type="button" class="btn" id="ig-load" aria-controls="ig-frame" aria-expanded="false" data-i18n="jack.load"></button>
+            <p class="embed-hint" data-i18n="jack.hint"></p>
+            <p class="embed-fallback"><span data-i18n="jack.fallback"></span></p>
+            <p class="quick">
+              <a class="btn ghost" href="https://www.instagram.com/help_jack_taldykorgan/" target="_blank" rel="noopener noreferrer" data-i18n="jack.profile"></a>
+              <a class="btn ghost" href="https://www.instagram.com/help_jack_taldykorgan/reels/" target="_blank" rel="noopener noreferrer" data-i18n="jack.reels"></a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & early portfolio -->
+    <section id="skills" aria-labelledby="h-skills">
+      <h2 id="h-skills" data-i18n="skills.h"></h2>
+      <div class="body">
+        <p data-i18n="skills.p"></p>
+        <ul class="plain">
+          <li data-i18n="skills.l1"></li>
+          <li data-i18n="skills.l2"></li>
+          <li data-i18n="skills.l3"></li>
+          <li data-i18n="skills.l4"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Future plans -->
+    <section id="plans" aria-labelledby="h-plans">
+      <h2 id="h-plans" data-i18n="plans.h"></h2>
+      <div class="body">
+        <p data-i18n="plans.p"></p>
+      </div>
+    </section>
+
+    <!-- Contact & privacy -->
+    <section id="contact" aria-labelledby="h-contact">
+      <h2 id="h-contact" data-i18n="contact.h"></h2>
+      <div class="body">
+        <p><span data-i18n="contact.p"></span>
+          <a href="https://t.me/deku_6" target="_blank" rel="noopener noreferrer">@deku_6</a></p>
+        <h3 data-i18n="contact.privH"></h3>
+        <p data-i18n="contact.privP"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 <span data-i18n="name">Shointay Aigerim</span></p>
+  </footer>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>
